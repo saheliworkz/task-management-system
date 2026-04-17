@@ -23,6 +23,7 @@ target/
 /nbproject/private/
 /nbbuild/
 /dist/
+src/main/resources/application.properties
 /nbdist/
 /.nb-gradle/
 build/
