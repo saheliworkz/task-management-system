@@ -17,7 +17,7 @@ public class TaskController {
     @Autowired
     private TaskService taskService;
 
-    // POST - Save a new task
+    // POST - Save a new task in the Task table
     @PostMapping
     public ResponseEntity<Task> saveTask(@Valid @RequestBody Task task) {
         Task savedTask = taskService.saveTask(task);
